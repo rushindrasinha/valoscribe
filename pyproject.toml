@@ -20,7 +20,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-    "pytest>=7.4.0",
+    "pytest>=9.0.3",
     "mypy>=1.5.0",
     "ruff>=0.1.0",  # Fast linter/formatter from Astral
 ]
